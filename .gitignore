@@ -1,0 +1,17 @@
+# Pliki tymczasowe i bazy danych Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.opendb
+*.db
+
+# Pliki binarne kompilacji (niepotrzebne na GitHubie)
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+
+
+*.ipch

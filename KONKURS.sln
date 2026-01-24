@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "KONKURS", "KONKURS\KONKURS.vcxproj", "{A839B41B-4301-410A-B6C9-3AE071C2C606}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementy rozwiązania", "Elementy rozwiązania", "{7F8959E7-6609-408B-B123-6E12CE2D6BC3}"
+	ProjectSection(SolutionItems) = preProject
+		KONKURS\fastText-main\src\aligned.h = KONKURS\fastText-main\src\aligned.h
+		KONKURS\fastText-main\src\args.cc = KONKURS\fastText-main\src\args.cc
+		KONKURS\fastText-main\src\args.h = KONKURS\fastText-main\src\args.h
+		KONKURS\fastText-main\src\autotune.cc = KONKURS\fastText-main\src\autotune.cc
+		KONKURS\fastText-main\src\autotune.h = KONKURS\fastText-main\src\autotune.h
+		KONKURS\fastText-main\src\densematrix.cc = KONKURS\fastText-main\src\densematrix.cc
+		KONKURS\fastText-main\src\densematrix.h = KONKURS\fastText-main\src\densematrix.h
+		KONKURS\fastText-main\src\dictionary.cc = KONKURS\fastText-main\src\dictionary.cc
+		KONKURS\fastText-main\src\dictionary.h = KONKURS\fastText-main\src\dictionary.h
+		KONKURS\fastText-main\src\fasttext.cc = KONKURS\fastText-main\src\fasttext.cc
+		KONKURS\fastText-main\src\fasttext.h = KONKURS\fastText-main\src\fasttext.h
+		KONKURS\fastText-main\src\loss.cc = KONKURS\fastText-main\src\loss.cc
+		KONKURS\fastText-main\src\loss.h = KONKURS\fastText-main\src\loss.h
+		KONKURS\fastText-main\src\matrix.cc = KONKURS\fastText-main\src\matrix.cc
+		KONKURS\fastText-main\src\matrix.h = KONKURS\fastText-main\src\matrix.h
+		KONKURS\fastText-main\src\meter.cc = KONKURS\fastText-main\src\meter.cc
+		KONKURS\fastText-main\src\meter.h = KONKURS\fastText-main\src\meter.h
+		KONKURS\fastText-main\src\model.cc = KONKURS\fastText-main\src\model.cc
+		KONKURS\fastText-main\src\model.h = KONKURS\fastText-main\src\model.h
+		KONKURS\fastText-main\src\productquantizer.cc = KONKURS\fastText-main\src\productquantizer.cc
+		KONKURS\fastText-main\src\productquantizer.h = KONKURS\fastText-main\src\productquantizer.h
+		KONKURS\fastText-main\src\quantmatrix.cc = KONKURS\fastText-main\src\quantmatrix.cc
+		KONKURS\fastText-main\src\quantmatrix.h = KONKURS\fastText-main\src\quantmatrix.h
+		KONKURS\fastText-main\src\real.h = KONKURS\fastText-main\src\real.h
+		KONKURS\fastText-main\src\utils.cc = KONKURS\fastText-main\src\utils.cc
+		KONKURS\fastText-main\src\utils.h = KONKURS\fastText-main\src\utils.h
+		KONKURS\fastText-main\src\vector.cc = KONKURS\fastText-main\src\vector.cc
+		KONKURS\fastText-main\src\vector.h = KONKURS\fastText-main\src\vector.h
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A839B41B-4301-410A-B6C9-3AE071C2C606}.Debug|x64.ActiveCfg = Debug|x64
+		{A839B41B-4301-410A-B6C9-3AE071C2C606}.Debug|x64.Build.0 = Debug|x64
+		{A839B41B-4301-410A-B6C9-3AE071C2C606}.Debug|x86.ActiveCfg = Debug|Win32
+		{A839B41B-4301-410A-B6C9-3AE071C2C606}.Debug|x86.Build.0 = Debug|Win32
+		{A839B41B-4301-410A-B6C9-3AE071C2C606}.Release|x64.ActiveCfg = Release|x64
+		{A839B41B-4301-410A-B6C9-3AE071C2C606}.Release|x64.Build.0 = Release|x64
+		{A839B41B-4301-410A-B6C9-3AE071C2C606}.Release|x86.ActiveCfg = Release|Win32
+		{A839B41B-4301-410A-B6C9-3AE071C2C606}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
